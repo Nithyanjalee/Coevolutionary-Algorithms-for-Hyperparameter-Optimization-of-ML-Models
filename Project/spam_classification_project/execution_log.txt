@@ -1,0 +1,466 @@
+
+================================================================================
+EVALUATING DATASET: emails.csv
+================================================================================
+
+============================================================
+Loading dataset: ../data/emails.csv
+============================================================
+Original samples: 5728
+After removing duplicates and NaN: 5695
+Label distribution: Spam=1368, Ham=4327
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 5695
+Training samples: 4556
+Testing samples: 1139
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM 1: Cooperative Coevolutionary Algorithm (CCEA)
+================================================================================
+
+============================================================
+Running Cooperative Coevolutionary Algorithm (CCEA)
+============================================================
+
+Generation 1/5
+Best n_estimators: 151
+Best max_depth: 16
+Best fitness (F1): 0.9706
+
+Generation 2/5
+Best n_estimators: 196
+Best max_depth: 29
+Best fitness (F1): 0.9905
+
+Generation 3/5
+Best n_estimators: 196
+Best max_depth: 29
+Best fitness (F1): 0.9905
+
+Generation 4/5
+Best n_estimators: 196
+Best max_depth: 30
+Best fitness (F1): 0.9905
+
+Generation 5/5
+Best n_estimators: 94
+Best max_depth: 30
+Best fitness (F1): 0.9907
+
+============================================================
+CCEA Optimization Complete
+Final Parameters: n_estimators=94, max_depth=30
+Final F1 Score: 0.9907
+============================================================
+
+============================================================
+Training and Evaluating: CCEA
+Parameters: {'n_estimators': 94, 'max_depth': 30}
+============================================================
+
+----------------------------------------
+Results for CCEA:
+----------------------------------------
+Accuracy:  0.984197
+Precision: 0.984413
+Recall:    0.984197
+F1-Score:  0.984031
+Training Time: 0.49s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 2: Grid Search
+================================================================================
+
+============================================================
+Running Grid Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Grid Search Complete
+Best Parameters: {'max_depth': 30, 'n_estimators': 200}
+Best F1 Score: 0.9726
+============================================================
+
+============================================================
+Training and Evaluating: Grid Search
+Parameters: {'max_depth': 30, 'n_estimators': 200}
+============================================================
+
+----------------------------------------
+Results for Grid Search:
+----------------------------------------
+Accuracy:  0.983319
+Precision: 0.983471
+Recall:    0.983319
+F1-Score:  0.983156
+Training Time: 0.87s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 3: Random Search
+================================================================================
+
+============================================================
+Running Random Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Random Search Complete
+Best Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+Best F1 Score: 0.9703
+============================================================
+
+============================================================
+Training and Evaluating: Random Search
+Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+============================================================
+
+----------------------------------------
+Results for Random Search:
+----------------------------------------
+Accuracy:  0.981563
+Precision: 0.981875
+Recall:    0.981563
+F1-Score:  0.981332
+Training Time: 0.42s
+----------------------------------------
+
+
+================================================================================
+EVALUATING DATASET: spam.csv
+================================================================================
+
+============================================================
+Loading dataset: ../data/spam.csv
+============================================================
+Original samples: 5171
+After removing duplicates and NaN: 4993
+Label distribution: Spam=1462, Ham=3531
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 4993
+Training samples: 3994
+Testing samples: 999
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM 1: Cooperative Coevolutionary Algorithm (CCEA)
+================================================================================
+
+============================================================
+Running Cooperative Coevolutionary Algorithm (CCEA)
+============================================================
+
+Generation 1/5
+Best n_estimators: 86
+Best max_depth: 16
+Best fitness (F1): 0.9662
+
+Generation 2/5
+Best n_estimators: 86
+Best max_depth: 29
+Best fitness (F1): 0.9928
+
+Generation 3/5
+Best n_estimators: 179
+Best max_depth: 30
+Best fitness (F1): 0.9943
+
+Generation 4/5
+Best n_estimators: 180
+Best max_depth: 30
+Best fitness (F1): 0.9945
+
+Generation 5/5
+Best n_estimators: 188
+Best max_depth: 30
+Best fitness (F1): 0.9943
+
+============================================================
+CCEA Optimization Complete
+Final Parameters: n_estimators=188, max_depth=30
+Final F1 Score: 0.9943
+============================================================
+
+============================================================
+Training and Evaluating: CCEA
+Parameters: {'n_estimators': 188, 'max_depth': 30}
+============================================================
+
+----------------------------------------
+Results for CCEA:
+----------------------------------------
+Accuracy:  0.964965
+Precision: 0.966389
+Recall:    0.964965
+F1-Score:  0.965276
+Training Time: 0.80s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 2: Grid Search
+================================================================================
+
+============================================================
+Running Grid Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Grid Search Complete
+Best Parameters: {'max_depth': 30, 'n_estimators': 100}
+Best F1 Score: 0.9676
+============================================================
+
+============================================================
+Training and Evaluating: Grid Search
+Parameters: {'max_depth': 30, 'n_estimators': 100}
+============================================================
+
+----------------------------------------
+Results for Grid Search:
+----------------------------------------
+Accuracy:  0.966967
+Precision: 0.968838
+Recall:    0.966967
+F1-Score:  0.967317
+Training Time: 0.46s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 3: Random Search
+================================================================================
+
+============================================================
+Running Random Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Random Search Complete
+Best Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+Best F1 Score: 0.9632
+============================================================
+
+============================================================
+Training and Evaluating: Random Search
+Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+============================================================
+
+----------------------------------------
+Results for Random Search:
+----------------------------------------
+Accuracy:  0.967968
+Precision: 0.969456
+Recall:    0.967968
+F1-Score:  0.968266
+Training Time: 0.36s
+----------------------------------------
+
+
+================================================================================
+EVALUATING DATASET: spam_ham_dataset.csv
+================================================================================
+
+============================================================
+Loading dataset: ../data/spam_ham_dataset.csv
+============================================================
+Original samples: 5572
+After removing duplicates and NaN: 5157
+Label distribution: Spam=641, Ham=4516
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 5110
+Training samples: 4088
+Testing samples: 1022
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM 1: Cooperative Coevolutionary Algorithm (CCEA)
+================================================================================
+
+============================================================
+Running Cooperative Coevolutionary Algorithm (CCEA)
+============================================================
+
+Generation 1/5
+Best n_estimators: 28
+Best max_depth: 16
+Best fitness (F1): 0.9568
+
+Generation 2/5
+Best n_estimators: 28
+Best max_depth: 16
+Best fitness (F1): 0.9568
+
+Generation 3/5
+Best n_estimators: 28
+Best max_depth: 28
+Best fitness (F1): 0.9768
+
+Generation 4/5
+Best n_estimators: 29
+Best max_depth: 30
+Best fitness (F1): 0.9787
+
+Generation 5/5
+Best n_estimators: 77
+Best max_depth: 30
+Best fitness (F1): 0.9800
+
+============================================================
+CCEA Optimization Complete
+Final Parameters: n_estimators=77, max_depth=30
+Final F1 Score: 0.9800
+============================================================
+
+============================================================
+Training and Evaluating: CCEA
+Parameters: {'n_estimators': 77, 'max_depth': 30}
+============================================================
+
+----------------------------------------
+Results for CCEA:
+----------------------------------------
+Accuracy:  0.964775
+Precision: 0.965272
+Recall:    0.964775
+F1-Score:  0.962569
+Training Time: 0.27s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 2: Grid Search
+================================================================================
+
+============================================================
+Running Grid Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Grid Search Complete
+Best Parameters: {'max_depth': 30, 'n_estimators': 150}
+Best F1 Score: 0.9611
+============================================================
+
+============================================================
+Training and Evaluating: Grid Search
+Parameters: {'max_depth': 30, 'n_estimators': 150}
+============================================================
+
+----------------------------------------
+Results for Grid Search:
+----------------------------------------
+Accuracy:  0.964775
+Precision: 0.964925
+Recall:    0.964775
+F1-Score:  0.962728
+Training Time: 0.56s
+----------------------------------------
+
+
+================================================================================
+ALGORITHM 3: Random Search
+================================================================================
+
+============================================================
+Running Random Search
+============================================================
+Fitting 3 folds for each of 30 candidates, totalling 90 fits
+
+============================================================
+Random Search Complete
+Best Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+Best F1 Score: 0.9542
+============================================================
+
+============================================================
+Training and Evaluating: Random Search
+Parameters: {'n_estimators': np.int64(90), 'max_depth': np.int64(25)}
+============================================================
+
+----------------------------------------
+Results for Random Search:
+----------------------------------------
+Accuracy:  0.960861
+Precision: 0.961535
+Recall:    0.960861
+F1-Score:  0.958045
+Training Time: 0.35s
+----------------------------------------
+
+
+================================================================================
+COMPREHENSIVE RESULTS SUMMARY
+================================================================================
+
+================================================================================
+Dataset: emails.csv
+================================================================================
+
+Algorithm            n_est    depth    Accuracy     Precision    Recall       F1-Score     Time(s)   
+--------------------------------------------------------------------------------------------------------
+CCEA                 94       30       0.984197     0.984413     0.984197     0.984031     0.49      
+Grid Search          200      30       0.983319     0.983471     0.983319     0.983156     0.87      
+Random Search        90       25       0.981563     0.981875     0.981563     0.981332     0.42      
+
+================================================================================
+Dataset: spam.csv
+================================================================================
+
+Algorithm            n_est    depth    Accuracy     Precision    Recall       F1-Score     Time(s)   
+--------------------------------------------------------------------------------------------------------
+CCEA                 188      30       0.964965     0.966389     0.964965     0.965276     0.80      
+Grid Search          100      30       0.966967     0.968838     0.966967     0.967317     0.46      
+Random Search        90       25       0.967968     0.969456     0.967968     0.968266     0.36      
+
+================================================================================
+Dataset: spam_ham_dataset.csv
+================================================================================
+
+Algorithm            n_est    depth    Accuracy     Precision    Recall       F1-Score     Time(s)   
+--------------------------------------------------------------------------------------------------------
+CCEA                 77       30       0.964775     0.965272     0.964775     0.962569     0.27      
+Grid Search          150      30       0.964775     0.964925     0.964775     0.962728     0.56      
+Random Search        90       25       0.960861     0.961535     0.960861     0.958045     0.35      
+
+================================================================================
+ALGORITHM COMPARISON ACROSS ALL DATASETS
+================================================================================
+
+CCEA:
+  Average Accuracy:  0.971312
+  Average Precision: 0.972025
+  Average Recall:    0.971312
+  Average F1-Score:  0.970625
+  Average Time:      0.52s
+
+Grid Search:
+  Average Accuracy:  0.971687
+  Average Precision: 0.972412
+  Average Recall:    0.971687
+  Average F1-Score:  0.971067
+  Average Time:      0.63s
+
+Random Search:
+  Average Accuracy:  0.970131
+  Average Precision: 0.970955
+  Average Recall:    0.970131
+  Average F1-Score:  0.969214
+  Average Time:      0.38s
+
+================================================================================
+Results saved to: classification_results.csv
+================================================================================
+

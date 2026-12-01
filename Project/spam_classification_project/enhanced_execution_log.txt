@@ -1,0 +1,179 @@
+Traceback (most recent call last):
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 233, in main
+    results_df = evaluate_single_dataset(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 158, in evaluate_single_dataset
+    results = evaluate_dataset_with_algorithm(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 125, in evaluate_dataset_with_algorithm
+    optimized_params, _ = optimizer.optimize(X_train, y_train)
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/multi_algorithm_ccea.py", line 213, in optimize
+    print(f"Gen {gen+1}: {self.param1_name}={param1_val:.4f if is_float1 else param1_val}, "
+ValueError: Invalid format specifier
+Traceback (most recent call last):
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 233, in main
+    results_df = evaluate_single_dataset(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 158, in evaluate_single_dataset
+    results = evaluate_dataset_with_algorithm(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 125, in evaluate_dataset_with_algorithm
+    optimized_params, _ = optimizer.optimize(X_train, y_train)
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/multi_algorithm_ccea.py", line 213, in optimize
+    print(f"Gen {gen+1}: {self.param1_name}={param1_val:.4f if is_float1 else param1_val}, "
+ValueError: Invalid format specifier
+Traceback (most recent call last):
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 233, in main
+    results_df = evaluate_single_dataset(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 158, in evaluate_single_dataset
+    results = evaluate_dataset_with_algorithm(
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/enhanced_main.py", line 125, in evaluate_dataset_with_algorithm
+    optimized_params, _ = optimizer.optimize(X_train, y_train)
+  File "/home/samitha/Desktop/Kemi/RESEARCH-20260426T095155Z-3-001/RESEARCH/spam_classification_project/multi_algorithm_ccea.py", line 213, in optimize
+    print(f"Gen {gen+1}: {self.param1_name}={param1_val:.4f if is_float1 else param1_val}, "
+ValueError: Invalid format specifier
+
+################################################################################
+# DATASET: emails.csv
+################################################################################
+
+============================================================
+Loading dataset: ../data/emails.csv
+============================================================
+Original samples: 5728
+After removing duplicates and NaN: 5695
+Label distribution: Spam=1368, Ham=4327
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 5695
+Training samples: 4556
+Testing samples: 1139
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM: Random Forest
+================================================================================
+
+================================================================================
+Step 1: Default Random Forest
+================================================================================
+
+============================================================
+Training: Default Random Forest
+Parameters: {'n_estimators': 100, 'max_depth': None}
+============================================================
+
+----------------------------------------
+Results for Default Random Forest:
+----------------------------------------
+Accuracy:  0.987709
+Precision: 0.987718
+Recall:    0.987709
+F1-Score:  0.987646
+Time: 0.58s
+----------------------------------------
+
+================================================================================
+Step 2: CCEA-Optimized Random Forest
+================================================================================
+
+Optimizing RANDOM_FOREST with CCEA
+============================================================
+
+ERROR processing emails.csv: Invalid format specifier
+
+################################################################################
+# DATASET: spam.csv
+################################################################################
+
+============================================================
+Loading dataset: ../data/spam.csv
+============================================================
+Original samples: 5171
+After removing duplicates and NaN: 4993
+Label distribution: Spam=1462, Ham=3531
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 4993
+Training samples: 3994
+Testing samples: 999
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM: Random Forest
+================================================================================
+
+================================================================================
+Step 1: Default Random Forest
+================================================================================
+
+============================================================
+Training: Default Random Forest
+Parameters: {'n_estimators': 100, 'max_depth': None}
+============================================================
+
+----------------------------------------
+Results for Default Random Forest:
+----------------------------------------
+Accuracy:  0.965966
+Precision: 0.967730
+Recall:    0.965966
+F1-Score:  0.966312
+Time: 0.52s
+----------------------------------------
+
+================================================================================
+Step 2: CCEA-Optimized Random Forest
+================================================================================
+
+Optimizing RANDOM_FOREST with CCEA
+============================================================
+
+ERROR processing spam.csv: Invalid format specifier
+
+################################################################################
+# DATASET: spam_ham_dataset.csv
+################################################################################
+
+============================================================
+Loading dataset: ../data/spam_ham_dataset.csv
+============================================================
+Original samples: 5572
+After removing duplicates and NaN: 5157
+Label distribution: Spam=641, Ham=4516
+Preprocessing texts (cleaning + lemmatization)...
+After removing empty texts: 5110
+Training samples: 4088
+Testing samples: 1022
+Fitting TF-IDF vectorizer...
+Feature dimensions: 2000
+
+================================================================================
+ALGORITHM: Random Forest
+================================================================================
+
+================================================================================
+Step 1: Default Random Forest
+================================================================================
+
+============================================================
+Training: Default Random Forest
+Parameters: {'n_estimators': 100, 'max_depth': None}
+============================================================
+
+----------------------------------------
+Results for Default Random Forest:
+----------------------------------------
+Accuracy:  0.971624
+Precision: 0.971145
+Recall:    0.971624
+F1-Score:  0.970749
+Time: 0.48s
+----------------------------------------
+
+================================================================================
+Step 2: CCEA-Optimized Random Forest
+================================================================================
+
+Optimizing RANDOM_FOREST with CCEA
+============================================================
+
+ERROR processing spam_ham_dataset.csv: Invalid format specifier
+
+No results to display.
